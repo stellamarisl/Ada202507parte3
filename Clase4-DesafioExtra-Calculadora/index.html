@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form id="calculadora">
+    <h2>Calculadora</h2>
+
+    <input type="number" id="num1" placeholder="Primer número" required>
+    <input type="number" id="num2" placeholder="Segundo número" required>
+
+    <select id="operacion" required>
+        <option value="">Seleccionar operación</option>
+        <option value="+">Sumar</option>
+        <option value="-">Restar</option>
+        <option value="*">Multiplicar</option>
+        <option value="/">Dividir</option>
+    </select>
+
+    <button type="submit">Calcular</button>
+
+    <div id="resultado"></div>
+</form>
+
+<script src="main.js"></script>
+</body>
+</html>

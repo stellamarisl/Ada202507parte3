@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #4236e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 1rem;
+}
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+form p {
+    margin-top: 15px;
+    font-weight: bold;
+}
+label {
+    display: block;
+    margin: 5px 0;
+    cursor: pointer;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #5900ff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #8e60eb;
+}
+#resultado {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* mensaje de advertencia */
+.advertencia {
+    color: red;
+    font-weight: bold;
+}
+
+/* mensaje correcto */
+.correcto {
+    color: green;
+    font-weight: bold;
+}

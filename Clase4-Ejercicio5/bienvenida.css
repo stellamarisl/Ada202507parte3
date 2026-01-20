@@ -1,0 +1,25 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #4236e6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* mensaje de bienvenida */
+#mensaje {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    font-size: 26px;
+    color: #333;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}

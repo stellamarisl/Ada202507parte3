@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.juego {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+.instruccion span {
+    font-weight: bold;
+    background: #eee;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.estado {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+.esperando {
+    background-color: #ddd;
+    color: #333;
+}
+
+.bien {
+    background-color: #c8f7c5;
+    color: #2d7a2d;
+}
+
+.error {
+    background-color: #f7c5c5;
+    color: #7a2d2d;
+}
+
+.ganaste {
+    background-color: #c5d9f7;
+    color: #1f3c88;
+}
+#reiniciar {
+    margin-top: 15px;
+    padding: 10px 15px;
+    gap: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+#reiniciar:hover {
+    background-color: #45a049;
+}

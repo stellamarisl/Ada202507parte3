@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Seleccion de opciones con radio y checkbox</title>
+</head>
+<body>
+    <form id="formulario">
+
+    <p>Color favorito:</p>
+    <label>
+        <input type="radio" name="color" value="Rojo">
+        Rojo
+    </label>
+    <label>
+        <input type="radio" name="color" value="Azul">
+        Azul
+    </label>
+    <label>
+        <input type="radio" name="color" value="Verde">
+        Verde
+    </label>
+
+    <p>Pasatiempos:</p>
+    <label>
+        <input type="checkbox" name="pasatiempo" value="Leer">
+        Leer
+    </label>
+    <label>
+        <input type="checkbox" name="pasatiempo" value="Música">
+        Música
+    </label>
+    <label>
+        <input type="checkbox" name="pasatiempo" value="Deporte">
+        Deporte
+    </label>
+
+    <button type="submit">Mostrar selección</button>
+
+    <div id="resultado"></div>
+
+</form>
+
+<script src="main.js"></script>
+
+</body>
+</html>

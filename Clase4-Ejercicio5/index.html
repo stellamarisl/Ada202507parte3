@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Generando una URL dinámica con location.search</title>
+</head>
+<body>
+    <form id="formulario">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" required>
+    <button type="submit">Enviar</button>
+</form>
+    <script src="main.js"></script>
+</body>
+</html>
+<!--¿Cómo puedes modificar location.href para redirigir a otra página?
+Asignándole una nueva URL como valor.
+location.href = 'bienvenida.html?nombre=Maria';
+
+¿Cómo puedes extraer el valor del nombre desde location.search?
+Usando URLSearchParams para leer los parámetros de la URL.
+const params = new URLSearchParams(location.search);
+const nombre = params.get('nombre');
+
+¿Cómo podrías hacer esto sin recargar la página?
+Mostrando/ocultando secciones sin redirigir.
+-->

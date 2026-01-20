@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Capturando y mostrando datos de un formulario</title>
+</head>
+<body>
+    <div class="primerformulario">
+    <form id="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" required>
+        <button type="submit">Enviar</button>
+    </form>
+    </div>
+    <div id="resultado"></div>
+    <script src="main.js"></script>
+</body>
+</html>
+<!--¿Cómo puedes capturar los valores de los inputs con
+JavaScript?
+Se pueden capturar accediendo a los elementos input mediante el DOM (por ejemplo con getElementById) y usando la propiedad .value, que devuelve el valor ingresado por la usuaria.
+
+¿Por qué es importante usar preventDefault() en el evento
+submit?
+Porque evita el comportamiento por defecto del formulario, que es recargar la página al enviarse.
+Al usar preventDefault(), podemos manejar los datos con JavaScript sin perder la información ni recargar la página.
+
+¿Cómo podrías mostrar los datos dentro de un div en lugar
+de la consola?
+Podrías crear un div en el HTML con un id específico (por ejemplo, "resultado") y luego, en el evento submit, en lugar de usar console.log(), podrías actualizar el contenido de ese div usando innerHTML o textContent para mostrar los datos capturados.
+-->

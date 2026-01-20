@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detección de Teclas Presionadas</title>
+</head>
+<body>
+    <input type="text" id="texto" placeholder="Escribí algo...">
+
+<p id="mensaje"></p>
+
+    <script src="main.js"></script>
+    <!--¿Qué diferencia hay entre keydown, keypress y keyup?
+    keydown → cuando la tecla baja
+    keypress → mientras la tecla está presionada 
+    (Solo detecta teclas que escriben caracteres
+    No detecta Enter, Shift, etc.
+    obsoleto en algunos navegadores)
+    keyup → cuando la tecla sube
+
+    ¿Cómo podrías hacer que solo ciertas teclas disparen un evento específico?
+    Con un if usando evento.key
+    Podrías usar una estructura condicional (if, switch) para verificar el valor de la tecla presionada (event.key o event.code) y ejecutar el evento solo si coincide con las teclas deseadas. 
+    input.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter") {
+        console.log("Se presionó Enter");
+    }
+});
+
+    ¿Cómo podrías mostrar un mensaje en la página cuando se presiona la tecla "Enter"?
+    Usando el mismo if dentro del event listener para keydown y modificando el contenido de un elemento HTML.
+    const input = document.getElementById("texto");
+input.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter") {
+        const mensaje = document.getElementById("mensaje");
+        mensaje.textContent = "¡Se presionó Enter!";
+        }
+    });
+
+    Detectás Enter
+    Cambiás el texto de un elemento
+    -->
+</body>
+</html>

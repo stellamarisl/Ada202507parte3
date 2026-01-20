@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controlando la Propagacion de Eventos</title>
+</head>
+<body>
+    <div id="abuelo">
+    Abuelo
+    <div id="padre">
+        Padre
+        <div id="hijo">Hijo (click acá)</div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+<!--¿Qué sucede cuando haces clic en el div hijo sin
+    stopPropagation()?
+    Se ejecutan:
+    evento del hijo
+    evento del padre
+    evento del abuelo
+    ¿Qué cambia al agregar stopPropagation() en el hijo?
+    Solo se ejecuta el evento del hijo.
+    ¿Cómo podrías usar esta técnica en un proyecto real?
+    Para evitar que eventos no deseados se propaguen
+    a elementos padres, lo que puede ser útil en formularios
+    -->
+</body>
+</html>
