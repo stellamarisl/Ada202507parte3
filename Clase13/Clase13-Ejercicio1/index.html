@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Prueba CORS</title>
+</head>
+<body>
+
+<h1>Test CORS</h1>
+
+<script>
+fetch("https://api.ejemplo-sin-cors.com/data")
+    .then(res => res.json())
+    .then(data => console.log(data))
+    .catch(error => console.error(error));
+</script>
+
+<!--Failed to load resource: net::ERR_NAME_NOT_RESOLVEDEntender este error
+index.html:15 TypeError: Failed to fetch
+    at index.html:12:1
+(anónimo) @ index.html:15Entender este error
+:5500/favicon.ico:1  Failed to load resource: the server responded with a status of 404 (Not Found)Entender este error
+index.html:1 Uncaught (in promise) Error: A listener indicated an asynchronous response by returning true, but the message channel closed before a response was received.
+
+En este caso, la API no envía el encabezado Access-Control-Allow-Origin, por lo que el navegador bloquea la solicitud.-->
+
+</body>
+</html>
