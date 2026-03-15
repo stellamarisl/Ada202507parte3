@@ -5,13 +5,13 @@ const form = document.getElementById("formPost");
 
 
 // ============================
-// 1️⃣ GET - OBTENER RAZAS
+// 1 GET - OBTENER RAZAS
 // ============================
 
 fetch("https://api.thedogapi.com/v1/breeds?limit=10", {
 
 headers:{
-"x-api-key":"live_FwJtzV28NY23siBMUSBJku9LnCW89dutenTuEzXf4a1qk5ZE0vNe3kn6ggtJEYKB"
+"x-api-key":"TU_API_KEY_AQUI"
 }
 
 })
@@ -62,7 +62,7 @@ console.error(error);
 
 
 // ============================
-// 2️⃣ POST - CREAR POST
+// 2 POST - CREAR POST
 // ============================
 
 form.addEventListener("submit", function(e){
@@ -104,7 +104,7 @@ console.error("Error al enviar", error);
 
 
 // ============================
-// 3️⃣ PATCH - EDITAR POST
+// 3 PATCH - EDITAR POST
 // ============================
 
 fetch("https://jsonplaceholder.typicode.com/posts/1", {
@@ -127,7 +127,7 @@ title:"Título actualizado"
 
 
 // ============================
-// 4️⃣ DELETE - ELIMINAR POST
+// 4 DELETE - ELIMINAR POST
 // ============================
 
 fetch("https://jsonplaceholder.typicode.com/posts/1", {
